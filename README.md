@@ -1,36 +1,23 @@
-# McKelvey Labs
-### Healthcare Operations | Python | SQL | AI Engineering
+# William McKelvey
 
-I'm a healthcare operations professional building practical software and AI solutions to solve real-world business problems.
+`mckelvey-labs` — transitioning from customer and Medicare operations into automation, software, and AI engineering.
 
-My background includes healthcare claims auditing, Medicare billing regulations, medical bill review, denial management, and EOB reconciliation.
+## Background
 
-I'm currently developing my technical skills in Python, SQL, AI application development, and workflow automation through hands-on projects.
+- **Remote Operations Customer Expert at Humana (Medicare).** Support members across billing, claims, authorizations, and enrollment. Handle payment issues, including filing and submitting underpayment issues to the provider side for resolution. Document work daily in Salesforce.
+- **Independent eBay electronics reseller and refurbisher** since 2010.
+- **Baptist pastor** since 2019.
 
-## Current Focus
+## Active work
 
-- Building Python applications for healthcare claims review.
-- Developing billing and payment troubleshooting tools.
-- Learning SQL, APIs, large language models (LLMs), and AI engineering.
-- Exploring practical AI automation for business operations.
+- **[billing-support-troubleshooting-lab](https://github.com/mckelvey-labs/billing-support-troubleshooting-lab)** — Hands-on Python training project, work in progress, written line by line by hand. Synthetic billing investigation tools, data loading, case triage, unit tests, and GitHub Actions CI.
+- **[healthcare-denial-copilot](https://github.com/mckelvey-labs/healthcare-denial-copilot)** — Python prototype (`app.py`, `web.py`, tests) exploring healthcare denial workflows with synthetic data.
+- **Workflow automation and AI** — Practical n8n automations, including a callback workflow for home-service trades, plus Google Apps Script tools and AI-assisted workflows.
 
-## Portfolio Projects
+All demonstration data is synthetic.
 
-| Project | Description | Technologies |
-|---|---|---|
-| Billing Support Troubleshooting Lab | Synthetic billing investigations, payment issues, and case triage | Python |
-| Healthcare Claims Auditor | Claims validation, duplicate detection, and automated review flags | Python |
-| SQL Billing Analytics | Billing reconciliation and financial reporting | SQL |
+## Technical skills
 
-*Projects are actively being developed. All demonstration data is synthetic.*
-
-## Technical Skills
-
-- **Programming:** Python (developing)
-- **Data:** SQL (learning)
-- **AI:** LLM applications, prompt engineering, AI-assisted workflows
-- **Automation:** n8n, Google Apps Script, Google Workspace
-
-## My Goal
-
-To combine real-world healthcare and billing operations experience with software engineering and artificial intelligence to build useful, reliable business applications.
+- **Python** — actively developing through handwritten projects and unit tests
+- **SQL, REST APIs, and webhooks** — learning
+- **Automation and tools** — n8n, Google Apps Script, Git and GitHub, Salesforce CRM, AI-assisted workflows
